@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description"
+    content="thebestpic – Premium luxury photography studio. Cinematic, emotional, timeless visual stories crafted with elegance.">
+  <title>thebestpic | Premium Luxury Photography Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Poppins:wght@300;400;500;600&family=Great+Vibes&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <script>
+    if (sessionStorage.getItem('thebestpic_session')) {
+      document.body.style.overflow = 'auto';
+      document.documentElement.classList.add('session-active');
+    }
+  </script>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- LUXURY ENTRANCE TRIGGER                       -->
+  <!-- ══════════════════════════════════════════════ -->
+  <div id="experience-trigger">
+    <div class="trigger-particles" id="triggerParticles"></div>
+    <div class="trigger-content">
+      <div class="trigger-logo-container">
+        <div class="trigger-logo-text">TB</div>
+      </div>
+      <h1 class="trigger-title">THEBESTPIC</h1>
+      <p class="trigger-subtitle">LUXURY PHOTOGRAPHY</p>
+      <button class="enter-btn" onclick="beginExperience()">
+        <span class="btn-text">Enter Experience</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SPLASH SCREEN -->
+  <div id="splash-screen">
+    <div class="splash-content">
+      <div class="splash-loader">
+        <div class="loader-ring"></div>
+        <span class="splash-logo-text">thebestpic</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- PAGE WRAPPER                                   -->
+  <!-- ══════════════════════════════════════════════ -->
+  <div class="page-wrapper">
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="close-menu" id="closeMenu"><i class="fa-solid fa-xmark"></i></div>
+      <a href="#hero">Home</a>
+      <a href="#gallery-section">Gallery</a>
+      <a href="#about-section">About</a>
+      <a href="#services-section">Services</a>
+      <a href="#featured-section">Featured</a>
+      <a href="#contact-section">Contact</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+      <div class="nav-logo">
+        <span class="logo-text serif">thebestpic</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#gallery-section">Gallery</a></li>
+        <li><a href="#about-section">About</a></li>
+        <li><a href="#services-section">Services</a></li>
+        <li><a href="#featured-section">Featured</a></li>
+        <li><a href="#contact-section">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#contact-section" class="btn btn-m nav-cta">Book Now</a>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 01: HERO — FAN CARDS + MARQUEE        -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-logo">thebestpic &nbsp; thebestpic &nbsp; thebestpic &nbsp; thebestpic &nbsp; thebestpic &nbsp; thebestpic &nbsp;</div>
+      <div class="wrap">
+        <span class="tag reveal-up">Premium Luxury Photography</span>
+        <h1 class="hero-title reveal-up">Crafting Timeless <span>Visual Stories</span></h1>
+        <p class="hero-sub reveal-up">Where every frame becomes a masterpiece. Cinematic, emotional, and breathtakingly beautiful photography that tells your story.</p>
+        <div class="image-strip-container">
+          <div class="image-strip">
+            <div class="strip-card"><img src="image.png" alt="Photography"></div>
+            <div class="strip-card"><img src="image copy 2.png" alt="Photography"></div>
+            <div class="strip-card"><img src="image copy 3.png" alt="Photography"></div>
+            <div class="strip-card"><img src="image copy 4.png" alt="Photography"></div>
+            <div class="strip-card"><img src="image copy 5.png" alt="Photography"></div>
+            <div class="strip-card"><img src="image copy 6.png" alt="Photography"></div>
+            <div class="strip-card"><img src="image copy 7.png" alt="Photography"></div>
+          </div>
+        </div>
+        <div class="hero-cta-bottom reveal-up">
+          <a href="#gallery-section" class="btn btn-m"><i class="fa-solid fa-images"></i> Explore Gallery</a>
+          <a href="#contact-section" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 02: GALLERY SHOWCASE (INFINITE CURVE) -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="gallery-showcase" id="gallery-section">
+      <div class="gallery-header">
+        <span class="tag reveal-up">Our Gallery</span>
+        <h2 class="h2 reveal-up">A Curated Visual <span class="serif">Journey</span></h2>
+        <p class="sub reveal-up" style="margin:15px auto 0">Timeless moments captured through our cinematic lens</p>
+      </div>
+      <div class="infinite-gallery-container">
+        <div class="infinite-gallery-track">
+          <!-- Set 1 -->
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 8.png" alt="Gallery"><div class="pill-overlay"><h4>Portrait</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 9.png" alt="Gallery"><div class="pill-overlay"><h4>Fashion</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 10.png" alt="Gallery"><div class="pill-overlay"><h4>Cinematic</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 11.png" alt="Gallery"><div class="pill-overlay"><h4>Lifestyle</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 12.png" alt="Gallery"><div class="pill-overlay"><h4>Editorial</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 13.png" alt="Gallery"><div class="pill-overlay"><h4>Creative</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 14.png" alt="Gallery"><div class="pill-overlay"><h4>Studio</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 15.png" alt="Gallery"><div class="pill-overlay"><h4>Candid</h4></div></a></div>
+          <!-- Set 2 (Duplicate for Loop) -->
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 8.png" alt="Gallery"><div class="pill-overlay"><h4>Portrait</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 9.png" alt="Gallery"><div class="pill-overlay"><h4>Fashion</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 10.png" alt="Gallery"><div class="pill-overlay"><h4>Cinematic</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 11.png" alt="Gallery"><div class="pill-overlay"><h4>Lifestyle</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 12.png" alt="Gallery"><div class="pill-overlay"><h4>Editorial</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 13.png" alt="Gallery"><div class="pill-overlay"><h4>Creative</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 14.png" alt="Gallery"><div class="pill-overlay"><h4>Studio</h4></div></a></div>
+          <div class="gallery-pill"><a class="img-link"><img src="image copy 15.png" alt="Gallery"><div class="pill-overlay"><h4>Candid</h4></div></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 03: ABOUT BRAND                       -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="about-brand" id="about-section">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-image-container reveal-up">
+            <img src="image copy 16.png" alt="thebestpic Studio">
+            <div class="trust-badge">
+              <i class="fa-solid fa-award" style="font-size:1.2rem;color:var(--gold)"></i>
+              <span>Premium Quality</span>
+            </div>
+          </div>
+          <div class="about-content-inner reveal-up">
+            <span class="tag">About thebestpic</span>
+            <h2 class="h2">Where Art Meets <br><em class="serif">Your Story</em></h2>
+            <p>At thebestpic, photography isn't just our profession — it's our art form. We believe every person, every moment, and every emotion deserves to be immortalized with cinematic precision and luxury aesthetics.</p>
+            <p>Our studio specializes in editorial photography, lifestyle portraits, and cinematic visual storytelling that transcends the ordinary.</p>
+            <div class="stats-container">
+              <div class="stat-card">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Sessions Captured</p>
+              </div>
+              <div class="stat-card">
+                <h3>10+</h3>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat-card">
+                <h3>25+</h3>
+                <p>Destinations</p>
+              </div>
+              <div class="stat-card">
+                <h3>98%</h3>
+                <p>Client Referrals</p>
+              </div>
+            </div>
+            <div class="signature-area">
+              <div class="signature-text">thebestpic</div>
+              <div class="founder-title">The Art of Visual Storytelling</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 04: SERVICES SHOWCASE (BOOK FLIP)     -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="services-showcase" id="services-section">
+      <div class="services-intro">
+        <span class="tag reveal-up">Our Services</span>
+        <h2 class="h2 reveal-up">Photography Experiences <br><em class="serif">Crafted with Elegance</em></h2>
+      </div>
+      <div class="wrap">
+        <div class="services-list">
+          <!-- Service 1 -->
+          <div class="service-book-container reveal-up">
+            <div class="book">
+              <div class="cover">
+                <div class="cover-img"><img src="image copy 17.png" alt="Portrait Photography"></div>
+                <div class="cover-title">
+                  <h3>Portrait Photography</h3>
+                  <span class="cover-tag">Luxury Sessions</span>
+                </div>
+              </div>
+              <div class="inside">
+                <p>Elegant sessions designed to capture your unique personality and create timeless luxury frames that will be treasured for generations.</p>
+                <a href="#contact-section" class="btn btn-m btn-sm">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 2 -->
+          <div class="service-book-container reveal-up">
+            <div class="book">
+              <div class="cover">
+                <div class="cover-img"><img src="image copy 18.png" alt="Fashion Editorial"></div>
+                <div class="cover-title">
+                  <h3>Fashion & Editorial</h3>
+                  <span class="cover-tag">High-End Visuals</span>
+                </div>
+              </div>
+              <div class="inside">
+                <p>High-end fashion photography with cinematic lighting and magazine-worthy editorial aesthetics for brands and individuals.</p>
+                <a href="#contact-section" class="btn btn-m btn-sm">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 3 -->
+          <div class="service-book-container reveal-up">
+            <div class="book">
+              <div class="cover">
+                <div class="cover-img"><img src="image copy 19.png" alt="Event Coverage"></div>
+                <div class="cover-title">
+                  <h3>Event Coverage</h3>
+                  <span class="cover-tag">Cinematic Stories</span>
+                </div>
+              </div>
+              <div class="inside">
+                <p>Comprehensive cinematic event coverage that captures every emotion, every celebration, every fleeting moment of joy.</p>
+                <a href="#contact-section" class="btn btn-m btn-sm">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 4 -->
+          <div class="service-book-container reveal-up">
+            <div class="book">
+              <div class="cover">
+                <div class="cover-img"><img src="image copy 20.png" alt="Product Photography"></div>
+                <div class="cover-title">
+                  <h3>Product Photography</h3>
+                  <span class="cover-tag">Premium Visuals</span>
+                </div>
+              </div>
+              <div class="inside">
+                <p>Premium product visuals crafted for brands seeking luxury aesthetics and commercial excellence that stands out.</p>
+                <a href="#contact-section" class="btn btn-m btn-sm">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 05: FEATURED STORY                    -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="featured-story" id="featured-section">
+      <div class="wrap">
+        <div class="featured-header">
+          <span class="tag reveal-up">Featured Story</span>
+          <h2 class="h2 reveal-up">A Story of <em class="serif">Light & Love</em></h2>
+        </div>
+        <div class="featured-grid">
+          <div class="featured-img-main reveal-up">
+            <img src="image copy 21.png" alt="Featured Photography">
+          </div>
+          <div class="featured-content reveal-up">
+            <h3 class="serif">The Eternal Gaze</h3>
+            <p>A deeply personal portrait series exploring the quiet beauty of human expression, captured in the fleeting warmth of golden hour light. Every frame tells a story that words cannot.</p>
+            <blockquote>
+              "Every photograph captured the essence of the moment so beautifully. Truly world-class artistry that we'll treasure forever."
+              <cite>— Arjun & Meera, Mumbai</cite>
+            </blockquote>
+          </div>
+          <div class="featured-img-secondary reveal-up">
+            <img src="image copy 22.png" alt="Featured Photography">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 06: TESTIMONIALS (INFINITE SCROLL)    -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="testimonials-section">
+      <div class="wrap">
+        <div class="testimonials-header">
+          <span class="tag reveal-up">Client Love</span>
+          <h2 class="h2 reveal-up">What Our Clients <em class="serif">Say</em></h2>
+        </div>
+      </div>
+      <div class="testimonials-track-container">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"Absolutely stunning work. Every photo was a masterpiece. The attention to detail and artistic vision is unmatched."</p>
+            <div class="testimonial-author"><strong>Priya Sharma</strong><span>Delhi</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"The most premium photography experience we've ever had. Cinematic quality that brought tears to our eyes."</p>
+            <div class="testimonial-author"><strong>Rahul & Anitha</strong><span>Bangalore</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"Incredible artistry and professionalism. They captured emotions we didn't even know existed in those moments."</p>
+            <div class="testimonial-author"><strong>Vikram & Sanya</strong><span>Hyderabad</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"They made us feel so comfortable. The candid shots are pure magic! Truly world-class quality photography."</p>
+            <div class="testimonial-author"><strong>Arjun Kapoor</strong><span>Mumbai</span></div>
+          </div>
+          <!-- Duplicate for infinite scroll -->
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"Absolutely stunning work. Every photo was a masterpiece. The attention to detail and artistic vision is unmatched."</p>
+            <div class="testimonial-author"><strong>Priya Sharma</strong><span>Delhi</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"The most premium photography experience we've ever had. Cinematic quality that brought tears to our eyes."</p>
+            <div class="testimonial-author"><strong>Rahul & Anitha</strong><span>Bangalore</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"Incredible artistry and professionalism. They captured emotions we didn't even know existed in those moments."</p>
+            <div class="testimonial-author"><strong>Vikram & Sanya</strong><span>Hyderabad</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"They made us feel so comfortable. The candid shots are pure magic! Truly world-class quality photography."</p>
+            <div class="testimonial-author"><strong>Arjun Kapoor</strong><span>Mumbai</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 07: MASONRY PORTFOLIO GRID            -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="masonry-section" id="masonry-section">
+      <div class="wrap">
+        <div class="masonry-header">
+          <span class="tag reveal-up">Portfolio</span>
+          <h2 class="h2 reveal-up">Visual <em class="serif">Masterpieces</em></h2>
+        </div>
+        <div class="masonry-grid">
+          <div class="masonry-item reveal-up"><img src="image copy 23.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item tall reveal-up"><img src="image copy 24.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 25.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 26.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item tall reveal-up"><img src="image copy 27.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 28.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 29.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item tall reveal-up"><img src="image copy 30.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 31.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 32.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item tall reveal-up"><img src="image copy 33.png" alt="Portfolio" loading="lazy"></div>
+          <div class="masonry-item reveal-up"><img src="image copy 34.png" alt="Portfolio" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 08: LUXURY BOOKING CTA                -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="booking-cta">
+      <div class="booking-bg">
+        <img src="image copy 35.png" alt="Booking Background">
+      </div>
+      <div class="booking-overlay"></div>
+      <div class="booking-content reveal-up">
+        <span class="tag" style="color:#C9A84C">Ready to Create?</span>
+        <h2 class="h2" style="color:#fff">Let's Craft Your <em class="serif">Visual Story</em></h2>
+        <p style="color:rgba(255,255,255,0.7);max-width:500px;margin:15px auto 30px">Book a luxury photography session and let us transform your moments into timeless masterpieces.</p>
+        <div class="booking-btns">
+          <a href="#contact-section" class="btn btn-gold"><i class="fa-solid fa-calendar-check"></i> Book a Session</a>
+          <a href="https://wa.me/" class="btn btn-outline-light"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SECTION 09: CONTACT                           -->
+    <!-- ══════════════════════════════════════════════ -->
+    <section class="contact-section" id="contact-section">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div class="contact-left reveal-up">
+            <span class="tag">Get In Touch</span>
+            <h2 class="h2">Let's Bring Your <br><em class="serif">Vision to Life</em></h2>
+            <p class="sub">Ready to create something extraordinary? Reach out and let us craft your visual story with the artistry it deserves.</p>
+            <div class="contact-info-list">
+              <a href="mailto:hello@thebestpic.in" class="contact-info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>hello@thebestpic.in</span>
+              </a>
+              <a href="tel:+919876543210" class="contact-info-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 98765 43210</span>
+              </a>
+              <div class="contact-info-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Studio Location, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-right reveal-up">
+            <div class="contact-social-grid">
+              <a href="#" class="social-card">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+              </a>
+              <a href="#" class="social-card">
+                <i class="fa-brands fa-youtube"></i>
+                <span>YouTube</span>
+              </a>
+              <a href="#" class="social-card">
+                <i class="fa-brands fa-pinterest"></i>
+                <span>Pinterest</span>
+              </a>
+              <a href="https://wa.me/" class="social-card">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- FOOTER                                        -->
+    <!-- ══════════════════════════════════════════════ -->
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand reveal-up">
+            <h2 class="serif">thebestpic</h2>
+            <p>Crafting timeless visual stories with elegance, emotion, and cinematic artistry.</p>
+          </div>
+          <div class="footer-links-group reveal-up">
+            <h4>Navigate</h4>
+            <a href="#hero">Home</a>
+            <a href="#gallery-section">Gallery</a>
+            <a href="#about-section">About</a>
+            <a href="#services-section">Services</a>
+            <a href="#contact-section">Contact</a>
+          </div>
+          <div class="footer-links-group reveal-up">
+            <h4>Services</h4>
+            <a href="#services-section">Portrait Photography</a>
+            <a href="#services-section">Fashion & Editorial</a>
+            <a href="#services-section">Event Coverage</a>
+            <a href="#services-section">Product Photography</a>
+          </div>
+          <div class="footer-links-group reveal-up">
+            <h4>Connect</h4>
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="mailto:hello@thebestpic.in">Email</a>
+            <a href="tel:+919876543210">Phone</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 thebestpic. All Rights Reserved.</p>
+          <p>Crafted with <i class="fa-solid fa-heart"></i> by thebestpic Studio</p>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /page-wrapper -->
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="Lightbox" id="lightboxImg">
+  </div>
+
+  <!-- FLOATING ACTION BTN -->
+  <a href="https://wa.me/" class="float-whatsapp" id="floatWhatsapp" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
